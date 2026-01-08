@@ -1,0 +1,6 @@
+# Note: On Windows, livekit-blingfire is not available.
+# Use install.ps1 script for Windows installation, or install packages individually.
+# For Linux/macOS, you can use: pip install -r requirements.txt
+
+livekit-agents[openai,simli]~=1.2
+python-dotenv~=1.0
